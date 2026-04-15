@@ -1,3 +1,24 @@
-{{ currentJoke }}
+<div class="app">
+
+  <h1>Get This Joke?</h1>
+
+  <div class="card" *ngIf="currentJoke">
+    <p class="joke-text">{{ currentJoke.joke }}</p>
+
+    <div class="actions">
+      <button class="like" (click)="likeJoke()">👍</button>
+      <button class="dislike" (click)="dislikeJoke()">👎</button>
+    </div>
+  </div>
+
+  <div class="list" style="list-style: none;">
+    <h2>📚 My Liked jokes</h2>
+
+    <div class="list-item" *ngFor="let joke of savedJokes">
+      {{ joke.joke }}
+    </div>
+  </div>
+
+</div>
 
 <router-outlet />

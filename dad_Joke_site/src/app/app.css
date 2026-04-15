@@ -1,0 +1,106 @@
+h1 {
+  text-align: center;
+  color: white;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  margin: 25px 0;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* TEXTE */
+.joke-text {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* BOUTONS */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.actions button {
+  border: none;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* LIKE */
+.like {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  color: white;
+}
+
+.like:hover {
+  transform: scale(1.15);
+  box-shadow: 0 10px 25px rgba(67,233,123,0.6);
+}
+
+/* DISLIKE */
+.dislike {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: white;
+}
+
+.dislike:hover {
+  transform: scale(1.15);
+  box-shadow: 0 10px 25px rgba(255,65,108,0.6);
+}
+
+/* LIST CONTAINER */
+.list {
+  background: rgba(255,255,255,0.95);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* LIST TITLE */
+.list h2 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* LIST ITEM */
+.list-item {
+  padding: 12px 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  background: #f7f7f7;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+/* HOVER LIST */
+.list-item:hover {
+  background: #eaeaea;
+  transform: translateX(5px);
+}
+
+/* DERNIER ITEM */
+.list-item:last-child {
+  margin-bottom: 0;
+}
+
+.list ul {
+  list-style: none !important;;
+}

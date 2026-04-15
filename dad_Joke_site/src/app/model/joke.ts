@@ -1,4 +1,4 @@
-export interface Joke {
+export interface JokeModel {
     id: string;
-    Joke: string;
+    joke: string;
 }
